@@ -1,0 +1,4 @@
+{
+  "embedding_model_path": "./model/vector_search/BAAI_bge-large-zh-v1.5",
+  "rerank_model_path": "./model/rerank/BAAI_bge_reranker_large"
+}
